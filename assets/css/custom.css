@@ -1,0 +1,91 @@
+/* Additions on top of theme-luka.css — uses the same palette variables */
+
+/* Areas of interest */
+body.theme-luka .interest-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+body.theme-luka .interest-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  padding: 14px 16px;
+  border: 1px solid var(--luka-hairline);
+  border-radius: 12px;
+  background: var(--luka-surface);
+  transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+body.theme-luka .interest-item:hover {
+  border-color: var(--luka-border);
+  transform: translateY(-1px);
+}
+
+body.theme-luka .interest-icon {
+  flex: 0 0 36px;
+  height: 36px;
+  border-radius: 10px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--luka-accent-soft);
+  color: var(--luka-accent-text);
+  font-size: 15px;
+}
+
+body.theme-luka .section-body p.interest-title {
+  margin: 0 0 2px;
+  font-weight: 600;
+  color: var(--luka-heading);
+}
+
+body.theme-luka .section-body p.interest-desc {
+  margin: 0;
+  font-size: 0.92em;
+  color: var(--luka-secondary);
+}
+
+/* Non-link project title */
+body.theme-luka span.project-title {
+  font-weight: 600;
+  color: var(--luka-heading);
+}
+
+/* Skills */
+body.theme-luka .skill-group {
+  margin-bottom: 16px;
+}
+
+body.theme-luka .section-body p.skill-label {
+  margin: 0 0 8px;
+  font-size: 0.8em;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--luka-secondary);
+}
+
+body.theme-luka .chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+body.theme-luka .chip {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 999px;
+  font-size: 0.88em;
+  font-weight: 500;
+  color: var(--luka-accent-text);
+  background: var(--luka-accent-soft);
+  border: 1px solid var(--luka-border);
+}
+
+body.theme-luka .chip.chip-soft {
+  color: var(--luka-text);
+  background: transparent;
+  border-color: var(--luka-hairline);
+}
